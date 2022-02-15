@@ -1,5 +1,7 @@
 Welcome to the elite-king-board wiki!
 
+🔽 변경사항 있으면 수정..!
+
 ## This Project Is ...
 게시판 만들기 
 
@@ -10,3 +12,4 @@ Welcome to the elite-king-board wiki!
 - Vue
 - Spring boot
 - Jpa
+- Mysql
