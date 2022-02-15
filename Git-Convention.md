@@ -33,10 +33,3 @@ Allowed `<type>`
 1. 본문은 영문 기준 72자마다 줄 바꾸기
 1. 본문은 어떻게보다 무엇을, 왜에 맞춰 작성하기
 
----
-
-# 📌 Coding Convention
-- 기본적으로, Java Google Style Guide를 따른다.
-- 이 외의 부분은 팀원과 협의하여 결정한다.
-
-
