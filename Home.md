@@ -1,4 +1,4 @@
-`Welcome to the elite-king-board wiki!`
+🎉 `Welcome to the elite-king-board wiki!`
 
 🔽 변경사항 있으면 수정..!
 
