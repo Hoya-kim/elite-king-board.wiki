@@ -1,1 +1,3 @@
 Welcome to the elite-king-board wiki!
+## 우리가 사용하는 기술스택은...
+![image](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9xspmhdfIvgCgIULMCG-cWP6DozrJ2lpa3Vy6csmByl6PKc-HjCXfqyU1xk6un8qRUhU&usqp=CAU)
