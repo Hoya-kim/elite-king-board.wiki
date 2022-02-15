@@ -5,7 +5,7 @@
 ## This Project Is ...
 엘리트 킹 게시판 만들기 
 
-## Skills
+## ⚒ Skills
 <img style="margin:50px 0 10px 0" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9xspmhdfIvgCgIULMCG-cWP6DozrJ2lpa3Vy6csmByl6PKc-HjCXfqyU1xk6un8qRUhU&usqp=CAU" alt="factorio thumbnail" width=200 />
 
 - Native App
