@@ -13,7 +13,8 @@ Git의 커밋 단위는 앞 단계에서 README.md 파일에 정리한 기능 �
 ```
 
 
-Allowed `<type>`
+### Allowed `<type>`
+
 - feat (feature)
 - fix (bug fix)
 - docs (documentation)
@@ -23,6 +24,7 @@ Allowed `<type>`
 - chore (maintain)
 
 
+### Commit message
 
 1. 제목과 본문을 한 줄 띄워 분리하기
 1. 제목은 영문 기준 50자 이내로
