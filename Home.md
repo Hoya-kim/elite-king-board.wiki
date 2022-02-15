@@ -10,6 +10,6 @@
 
 - Native App
 - Vue
-- Spring boot
+- Spring boot 2.6 + JDK 17
 - Jpa
 - Mysql
