@@ -1,6 +1,6 @@
 # 🔑 변경중 !!!!!!!! - 사용하지 말것.
 
-## 🧐 회원 가입 - `/members/sign-up` `POST`
+## 🧐 회원 가입 - `/accounts/sign-up` `POST`
 
 ### Request
 ```
