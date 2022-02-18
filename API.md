@@ -1,3 +1,5 @@
+# 🔑 변경중 !!!!!!!!
+
 ## 🧐 회원 가입 - `/members/sign-up` `POST`
 
 ### Request
@@ -17,9 +19,9 @@ email;
 201 Created
 Location: /members/{memberId}
 {
-   nickname
-   email
-   joinedAt
-   role
+   String nickname
+   String email
+   LocalDateTime joinedAt
+   String role
 }
 ```
