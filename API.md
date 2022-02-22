@@ -21,7 +21,7 @@ email;
 ## 🧐 회원 가입 인증 메일 - `/members/authentication-mail/?email=${email}&token=${token}` `GET`
 
 ### Response
-```
+```java
 201 Created
 Location: /members/{memberId}
 {
