@@ -1,6 +1,6 @@
 # 🔑 변경중 !!!!!!!! - 사용하지 말것.
 
-## 🧐 회원 가입 - `/accounts/sign-up` `POST`
+## 🧐 회원 가입  요청 - `/accounts/sign-up` `POST`
 
 ### Request
 ```
@@ -13,6 +13,12 @@ password;
 @Pattern(regexp = ".+@11stcorp.com$")
 email;
 ```
+### Response
+```
+200 ok
+```
+
+## 🧐 회원 가입 인증 메일 - `/members/authentication-mail/?email=${email}&token=${token}` `GET`
 
 ### Response
 ```
@@ -21,7 +27,7 @@ Location: /members/{memberId}
 {
    String nickname
    String email
-   LocalDateTime joinedAt
+   LocalDateTime joinedAt //yyyy-MM-dd'T'HH:mm:ss
    String role
 }
 ```
