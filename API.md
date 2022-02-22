@@ -25,9 +25,12 @@ email;
 201 Created
 Location: /members/{memberId}
 {
-   String nickname
-   String email
-   LocalDateTime joinedAt //yyyy-MM-dd'T'HH:mm:ss
-   String role
+   {
+      String nickname
+      String email
+      LocalDateTime joinedAt //yyyy-MM-dd'T'HH:mm:ss
+      String role
+   },
+   // JWT Token
 }
 ```
