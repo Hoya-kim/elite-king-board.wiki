@@ -18,6 +18,10 @@ email;
 200 ok
 ```
 
+`형식이 맞지 않을 경우 400 Bad Request`
+> 추후에 각각의 예외처리가 필요하다면 변경
+
+
 ### 🧐 회원 가입 인증 메일 - `/members/authentication-mail/?email=${email}&token=${token}` `GET`
 
 ### Response
