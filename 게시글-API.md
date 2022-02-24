@@ -82,9 +82,9 @@
         "view_count": 2,
         "like_count": 3,
         "created_at": "2022-02-25T02:18:33.610426",
-        "created_by": "황인규",
+        "created_by": "name",
         "modified_at": "2022-02-25T02:19:26.711378",
-        "modified_by": "황인규"
+        "modified_by": "name"
     }
 }
 
