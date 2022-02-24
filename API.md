@@ -36,7 +36,7 @@ Location: /accounts/{accountsId}
 }
 ```
 
-### 로그인 - `/login`
+### 🧐 로그인 - `/login`
 ### Request
 ```java
 {
@@ -53,3 +53,8 @@ Header:
 Authorization: Bearer ${jwtToken}
 ```
 💡 Bearer뒤에 공백 있어야함 주의!
+
+
+### 🧐 로그아웃 - `/logout`
+###Respone
+`200 ok`
