@@ -18,8 +18,8 @@
   - ### {articleId} : Long articleId = 게시글 id
   - ### {articleCommentId} : Long articleCommentId = 댓글 id
   - ### articleCommentRequestDto
-    - #### content : 수정할 댓글 내용
-    - #### modifiedBy : 수정한 사람 (로그인 한 유저 아이디)
+    - ### content : 수정할 댓글 내용
+    - ### modifiedBy : 수정한 사람 (로그인 한 유저 아이디)
     - <img width="600" alt="image" src="https://user-images.githubusercontent.com/35948339/155567217-54d01a24-d65b-4b3d-988f-4847def560bf.png">
 ----------
 ## 댓글 삭제 API - /articles/{articleId}/article-comments/{articleCommentId} DELETE
