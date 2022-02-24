@@ -39,7 +39,7 @@ Location: /accounts/{accountsId}
 ```
 
 ### 🧐 로그인
-`/login`
+`/login` `POST`
 ### Request
 ```java
 {
@@ -59,6 +59,6 @@ Authorization: Bearer ${jwtToken}
 
 
 ### 🧐 로그아웃
-`/logout`
+`/logout` `GET` `POST`
 ###Respone
 `200 ok`
