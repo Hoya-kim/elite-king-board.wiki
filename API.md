@@ -61,4 +61,5 @@ Authorization: Bearer ${jwtToken}
 ### 🧐 로그아웃
 `/logout` `GET` `POST`
 ###Respone
+
 `200 ok`
