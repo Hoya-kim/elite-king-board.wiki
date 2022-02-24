@@ -1,5 +1,3 @@
-# 🔑 변경중 !!!!!!!! - 사용하지 말것.
-
 ### 🧐 회원 가입  요청 - `/accounts/sign-up` `POST`
 
 ### Request
@@ -27,7 +25,7 @@ email;
 ### Response
 ```java
 201 Created
-Location: /members/{memberId}
+Location: /accounts/{accountsId}
 {
    {
       String nickname
@@ -35,6 +33,23 @@ Location: /members/{memberId}
       LocalDateTime joinedAt //yyyy-MM-dd'T'HH:mm:ss
       String role
    },
-   // JWT Token
 }
 ```
+
+### 로그인 - `/login`
+### Request
+```java
+{
+   email: ${email},
+   password: ${password}
+}
+```
+
+### Response
+```java
+200 ok
+
+Header:
+Authorization: Bearer ${jwtToken}
+```
+💡 Bearer뒤에 공백 있어야함 주의!
