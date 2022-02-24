@@ -1,4 +1,5 @@
-### 🧐 회원 가입  요청 - `/accounts/sign-up` `POST`
+### 🧐 회원 가입  요청 
+`/accounts/sign-up` `POST`
 
 ### Request
 ```
@@ -20,7 +21,8 @@ email;
 > 추후에 각각의 예외처리가 필요하다면 변경
 
 
-### 🧐 회원 가입 인증 메일 - `/members/authentication-mail/?email=${email}&token=${token}` `GET`
+### 🧐 회원 가입 인증 메일
+`/members/authentication-mail/?email=${email}&token=${token}` `GET`
 
 ### Response
 ```java
@@ -36,7 +38,8 @@ Location: /accounts/{accountsId}
 }
 ```
 
-### 🧐 로그인 - `/login`
+### 🧐 로그인
+`/login`
 ### Request
 ```java
 {
@@ -55,6 +58,7 @@ Authorization: Bearer ${jwtToken}
 💡 Bearer뒤에 공백 있어야함 주의!
 
 
-### 🧐 로그아웃 - `/logout`
+### 🧐 로그아웃
+`/logout`
 ###Respone
 `200 ok`
