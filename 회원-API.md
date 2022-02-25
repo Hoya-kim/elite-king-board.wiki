@@ -51,9 +51,10 @@ Location: /accounts/{accountsId}
 ### Response
 ```java
 200 ok
-
-Header:
 Authorization: Bearer ${jwtToken}
+{
+"nickname": ${nickname}
+}
 ```
 💡 Bearer뒤에 공백 있어야함 주의!
 
